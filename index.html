@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>丹东市 2026年4月份 车型识别情况分析</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Microsoft YaHei', Arial, sans-serif; background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); min-height: 100vh; color: #fff; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { text-align: center; font-size: 2.5em; background: linear-gradient(90deg, #00d4ff, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin: 30px 0; }
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 30px; }
+        .stat-card { background: rgba(255,255,255,0.1); border-radius: 15px; padding: 25px; text-align: center; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); }
+        .stat-card .number { font-size: 2.5em; font-weight: bold; color: #00d4ff; }
+        .stat-card .label { color: #aaa; margin-top: 10px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden; }
+        th, td { padding: 15px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        th { background: rgba(124, 58, 237, 0.5); color: #fff; }
+        tr:hover { background: rgba(255,255,255,0.1); }
+        .warning { color: #ff6b6b; font-weight: bold; }
+        .footer { text-align: center; padding: 30px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 丹东市 2026年4月份 车型识别情况分析</h1>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="number">391,451</div>
+                <div class="label">总数据量</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">548</div>
+                <div class="label">识别问题车辆</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">11</div>
+                <div class="label">监测站点</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">0.14%</div>
+                <div class="label">问题率</div>
+            </div>
+        </div>
+
+        <h2 style="color:#00d4ff;margin:20px 0;">📊 各站点数据概览</h2>
+        <table>
+            <tr><th>站点名称</th><th>总数据量</th><th>问题车辆数</th><th>问题率</th></tr>
+            <tr><td>丹东市古城里</td><td>64,502 条</td><td class="warning">92 辆 ⚠️</td><td>0.14%</td></tr>
+            <tr><td>丹东市二台子</td><td>44,855 条</td><td class="warning">88 辆 ⚠️</td><td>0.20%</td></tr>
+            <tr><td>丹东市龙升</td><td>46,491 条</td><td>45 辆</td><td>0.10%</td></tr>
+            <tr><td>丹东市陡岗子</td><td>27,669 条</td><td>45 辆</td><td>0.16%</td></tr>
+            <tr><td>丹东市徐家台</td><td>34,001 条</td><td class="warning">71 辆 ⚠️</td><td>0.21%</td></tr>
+            <tr><td>丹东市青椅山</td><td>39,936 条</td><td>58 辆</td><td>0.15%</td></tr>
+            <tr><td>丹东市佟家</td><td>21,070 条</td><td>50 辆</td><td>0.24%</td></tr>
+            <tr><td>丹东市炮守营子</td><td>35,628 条</td><td>38 辆</td><td>0.11%</td></tr>
+            <tr><td>丹东市通远堡</td><td>39,061 条</td><td>30 辆</td><td>0.08%</td></tr>
+            <tr><td>丹东市苏甸</td><td>27,785 条</td><td>19 辆</td><td>0.07%</td></tr>
+            <tr><td>丹东市牛毛坞</td><td>11,453 条</td><td>12 辆</td><td>0.10%</td></tr>
+        </table>
+
+        <h2 style="color:#00d4ff;margin:20px 0;">🏆 TOP 5 识别问题严重站点</h2>
+        <table>
+            <tr><th>排名</th><th>站点</th><th>问题车辆</th><th>问题率</th></tr>
+            <tr><td>🥇</td><td>丹东市古城里</td><td class="warning">92 辆</td><td>0.14%</td></tr>
+            <tr><td>🥈</td><td>丹东市二台子</td><td class="warning">88 辆</td><td>0.20%</td></tr>
+            <tr><td>🥉</td><td>丹东市徐家台</td><td class="warning">71 辆</td><td>0.21%</td></tr>
+            <tr><td>4</td><td>丹东市青椅山</td><td>58 辆</td><td>0.15%</td></tr>
+            <tr><td>5</td><td>丹东市佟家</td><td>50 辆</td><td>0.24%</td></tr>
+        </table>
+
+        <h2 style="color:#00d4ff;margin:20px 0;">⚠️ 识别错误类型分析</h2>
+        <table>
+            <tr><th>错误类型</th><th>示例</th><th>说明</th></tr>
+            <tr><td>中货 ↔ 大货</td><td>辽F98536、辽F95516</td><td>货车被识别为另一种货车</td></tr>
+            <tr><td>小客 ↔ 小货</td><td>辽EF61333、辽A1V1S7</td><td>客车被误识为货车</td></tr>
+            <tr><td>大客 ↔ 小客</td><td>辽K6B779</td><td>大巴被误识为小车</td></tr>
+            <tr><td>特大货 ↔ 集装箱</td><td>辽AFP105、辽AEP556</td><td>大货车被误识为集装箱</td></tr>
+        </table>
+
+        <div class="footer">
+            <p>数据来源：辽宁省公路交通数据平台</p>
+            <p>查询时间：2026年4月 | 生成时间：2026-04-09</p>
+        </div>
+    </div>
+</body>
+</html>
